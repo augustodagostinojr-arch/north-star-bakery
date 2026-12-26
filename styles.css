@@ -111,3 +111,16 @@ footer { border-top: 2px solid var(--wheat); margin-top: 3rem; padding: 1.5rem 0
 summary { cursor: pointer; color: var(--brick); font-weight: bold; }
 details p { margin-top: .75rem; }
 main img { border-radius: .35rem; }
+
+/* Pickup planner and form feedback */
+#planner { border-bottom: 1px solid var(--brick); padding-bottom: 1.25rem; }
+#planner button { width: 100%; }
+#estimate, #review { background: var(--cream); padding: 1rem; margin: 1rem 0; }
+#estimate strong { display: block; font: bold 1.5rem Georgia, serif; }
+#memory { margin: .7rem 0; font-size: .94rem; }
+#reset { background: transparent; color: var(--brick); text-decoration: underline; padding: .35rem; }
+.error { display: block; color: var(--brick); font-weight: bold; margin-top: .25rem; }
+[aria-invalid="true"] { border: 2px solid var(--brick); }
+button:disabled { opacity: .65; cursor: default; }
+#review { background: var(--wheat); overflow-wrap: anywhere; }
+#summary { white-space: pre-line; }

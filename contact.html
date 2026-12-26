@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact and Preorders | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="bakery.js" defer></script>
 </head>
 <body>
 <header>
@@ -22,6 +23,22 @@
   <h1>Contact and Preorders</h1>
   <div class="split">
   <aside>
+  <div id="planner" hidden>
+    <h2>Cookie box planner</h2>
+    <p>Six cookies per box · $8 per box</p>
+    <label for="guests">How many people?</label>
+    <input id="guests" type="number" min="1" max="120" value="6">
+    <label for="portion">Cookies per person</label>
+    <select id="portion">
+      <option value="1">1 each</option>
+      <option value="2">2 each</option>
+      <option value="3">3 each</option>
+    </select>
+    <div id="estimate" aria-live="polite"></div>
+    <button id="use" type="button">Add to preorder</button>
+    <p id="memory" role="status"></p>
+    <button type="button" id="reset">Reset planner</button>
+  </div>
   <h2>Picking up an order?</h2>
   <h3>Find us</h3>
   <p>24 Main Street, Beacon, NY 12508</p>
@@ -32,7 +49,7 @@
   </aside>
   <section>
   <h2>Ask a question or request a pickup</h2>
-  <p>We'll email you to confirm availability and price.
+  <p>Review your request here before contacting the shop. This demo does not send orders.
     Fields marked with an asterisk (*) are required.</p>
   <form method="post">
     <fieldset>
@@ -59,7 +76,12 @@
       <p><label for="allergy">Allergy notes (optional)</label>
         <textarea id="allergy" name="allergy" rows="2"></textarea></p>
     </fieldset>
-    <button type="submit">Send request</button>
+    <button type="submit">Review request</button>
+    <section id="review" tabindex="-1" hidden>
+      <h2>Request ready for review</h2>
+      <p id="summary"></p>
+      <p>Nothing has been sent. Check with the bakery for availability.</p>
+    </section>
   </form>
   </section>
   </div>
